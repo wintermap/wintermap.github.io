@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santafied's Safe Code Finder 9000</title>
+    <link rel="icon" href="favicon.svg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/98.css@0.1.20/dist/98.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="i0" aria-hidden="true"></canvas>
+
+    <main class="window">
+        <div class="title-bar">
+            <div class="title-bar-text">
+                <svg width="16" height="16">
+                    <use href="icons.svg#safe" />
+                </svg><span id="i1">Log on</span>
+            </div>
+            <div class="title-bar-controls" aria-hidden="true">
+                <button aria-label="Minimize" tabindex="-1"></button>
+                <button aria-label="Maximize" tabindex="-1"></button>
+                <button aria-label="Close" tabindex="-1"></button>
+            </div>
+        </div>
+        <div class="c0" aria-hidden="true"></div>
+
+        <div class="i2" id="i2" aria-hidden="true" hidden>
+            <span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span>
+        </div>
+
+        <section id="i3" class="window-body">
+            <div class="c1">
+                <svg width="32" height="32">
+                    <use href="icons.svg#gift" />
+                </svg>
+                <p>Welcome to Santafied's Safe Code Finder 9000.<br>Log on to search the database.</p>
+            </div>
+            <div class="c2" id="i4"><button class="default" id="i5" type="button">Log on</button>
+            </div>
+            <div id="i6" hidden>
+                <p class="c6">Logging on...</p>
+                <div class="c7"><span id="i7"></span></div>
+            </div>
+        </section>
+
+        <section id="i8" class="window-body" hidden>
+            <form id="i9">
+                <fieldset>
+                    <legend>Find your safe code</legend>
+                    <div class="c3">
+                        <svg width="32" height="32">
+                            <use href="icons.svg#safe" />
+                        </svg>
+                        <div class="c4">
+                            <label for="playerInput"><u>U</u>sername:</label>
+                            <input id="ia" type="text" autocomplete="off" spellcheck="false">
+                            <p>Enter your username to find your personal four-digit safe code.</p>
+                        </div>
+                        <div class="c5">
+                            <button class="default" id="ib" type="submit">Search</button>
+                        </div>
+                    </div>
+                </fieldset>
+            </form>
+            <div id="ic" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <nav class="cb" aria-hidden="true">
+        <button tabindex="-1"><svg width="16" height="16">
+                <use href="icons.svg#flag" />
+            </svg>Start</button>
+        <button class="cc" tabindex="-1"><svg width="16" height="16">
+                <use href="icons.svg#safe" />
+            </svg>Safe Code Finder 9000</button>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
